@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile Page</title>
+
+<style>
+
+/* Body Style */
+body {
+  background: linear-gradient(to right, #6dd5fa, #2980b9);
+  font-family: Arial, sans-serif;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Navigation (Top Left) */
+ul {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.back-link {
+  text-decoration: none;
+  color: white;
+  background-color: black;
+  padding: 8px 12px;
+  display: inline-block;
+  margin-bottom: 5px;
+  border-radius: 5px;
+}
+
+.back-link:hover {
+  background-color: gray;
+}
+
+/* Profile Card */
+.profile-card {
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  text-align: center;
+  padding: 30px;
+  width: 350px;
+  transition: transform 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: scale(1.05);
+}
+
+.profile-img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  border: 5px solid #2980b9;
+  margin-bottom: 15px;
+}
+
+.name {
+  color: #2c3e50;
+  margin: 10px 0;
+}
+
+.title {
+  color: #2980b9;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.profile-section h3 {
+  color: #34495e;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<ul>
+  <li><a href="Page.html" class="back-link">Back to Main Page</a></li>
+  <li><a href="Galary.html" class="back-link">Enter Gallery</a></li>
+</ul>
+
+<!-- Profile Card -->
+<div class="profile-card">
+  <img src="OIP.webp" alt="Profile Image" class="profile-img">
+  <h2 class="name">JM Company</h2>
+  <p class="title">Web Developer</p>
+
+  <div class="profile-section">
+    <h3>About</h3>
+    <p>We provide good quality services and creative designs.</p>
+  </div>
+</div>
+
+</body>
+</html>

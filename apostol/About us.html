@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us</title>
+
+<style>
+
+/* Body */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #6dd5fa, #2980b9);
+  padding: 20px;
+}
+
+/* Navigation */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.back-link {
+  text-decoration: none;
+  color: white;
+  background-color: black;
+  padding: 8px 12px;
+  display: inline-block;
+  margin-bottom: 5px;
+  border-radius: 5px;
+}
+
+.back-link:hover {
+  background-color: gray;
+}
+
+/* Motivation Box */
+.motivation-box {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.motivation-box h1 {
+  color: #2980b9;
+}
+
+.motivation-box p {
+  color: #333;
+  font-size: 18px;
+}
+
+.motivation-box button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: #2980b9;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.motivation-box button:hover {
+  background: #1f6391;
+}
+
+/* Profile Card */
+.profile-card {
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  text-align: center;
+  padding: 30px;
+  max-width: 500px;
+  margin: auto;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.name {
+  color: #2c3e50;
+}
+
+.title {
+  color: #2980b9;
+}
+
+.profile-section h3 {
+  color: #34495e;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<ul>
+  <li><a href="Page.html" class="back-link">Back to Main Page</a></li>
+  <li><a href="Galary.html" class="back-link">Enter Gallery</a></li>
+</ul>
+
+<!-- Motivation Section -->
+<div class="motivation-box">
+  <h1>Believe in Yourself</h1>
+  <p>
+    Success doesn’t come from what you do occasionally.
+    It comes from what you do consistently.
+    Never stop learning. Never stop trying.
+  </p>
+  <button onclick="alert('Keep Going! You Can Do It!')">
+    Get Inspired
+  </button>
+</div>
+
+<!-- Profile Card -->
+<div class="profile-card">
+  <img src="752.jpeg" alt="Profile picture" class="profile-img">
+  <h1 class="name">Apostol John Michael</h1>
+  <h2 class="title">Skills: Noob Web Developer</h2>
+
+  <div class="profile-section">
+    <h3>Hobby: Play Basketball</h3>
+    <h3>Age: 21</h3>
+    <h3>Birthday: Dec 14, 2005</h3>
+  </div>
+</div>
+
+</body>
+</html>
